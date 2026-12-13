@@ -6,6 +6,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## Unreleased
 
+### Changed
+- Improve repo setup via Suntory 1.15.0
+
 ## 1.0.1 - 2026-09-25
 ### Fixed
 - Fix package publishing via Suntory 1.9.0
