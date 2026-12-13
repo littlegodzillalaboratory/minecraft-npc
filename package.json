@@ -34,22 +34,22 @@
     "test": "./test"
   },
   "dependencies": {
-    "bagofcli": "^3.1.0",
-    "canvas": "^3.2.3",
-    "mineflayer": "^4.39.0",
+    "bagofcli": "^4.0.0",
+    "canvas": "^3.2.5",
+    "mineflayer": "^4.39.1",
     "mineflayer-chatgpt": "^2.0.0",
     "mineflayer-pathfinder": "^2.4.5",
     "mineflayer-pvp": "^1.3.2",
-    "mineflayer-web-inventory": "^1.8.5",
+    "mineflayer-web-inventory": "^2.2.1",
     "prismarine-viewer": "^1.33.0",
-    "three": "^0.186.1"
+    "three": "^0.187.0"
   },
   "overrides": {
     "minecraft-data": "^3.113.2"
   },
   "devDependencies": {
     "@sinonjs/referee": "^11.0.2",
-    "esmock": "^2.7.6",
+    "esmock": "^3.0.0",
     "sinon": "^22.1.0"
   },
   "scripts": {},
