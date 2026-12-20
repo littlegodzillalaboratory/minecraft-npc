@@ -1,3 +1,23 @@
+# Use the same npm version everywhere that runs npm ci, so that every
+# environment reads package-lock.json the same way.
+#
+# Bob depends on madge, which declares typescript@^5.4.4 as an optional peer
+# dependency. Meanwhile mineflayer-pvp depends on mineflayer-utils, which pulls
+# in typescript@^3.9.7 and puts TypeScript 3 at the root of node_modules, so
+# madge's peer dependency is never met.
+#
+# npm 10 and npm 11 handle that unmet optional peer differently:
+# - npm 11 leaves it out of package-lock.json
+# - npm 10 expects a nested node_modules/bob/node_modules/typescript@5.9.3
+#   entry for it
+#
+# So a lock file written by npm 11 makes npm ci on npm 10 (bundled with
+# Node.js 22) fail with:
+#   Missing: typescript@5.9.3 from lock file
+# Installing npm 11 before npm ci keeps the whole CI matrix consistent.
+x-pre-deps:
+	npm install -g npm@11.6.0
+
 x-post-deps-extra-apt:
 	# From https://github.com/Automattic/node-canvas?tab=readme-ov-file#compiling
 	apt-get install build-essential -y libcairo2-dev libpango1.0-dev libjpeg-dev libgif-dev librsvg2-dev
@@ -6,4 +26,4 @@ x-get-protocol-version:
 	# Filter "pc" to iron out "bedrock"
 	grep 1\\.21\\. node_modules/minecraft-data/minecraft-data/data/dataPaths.json | grep pc
 
-.PHONY: x-post-deps-extra-apt x-get-protocol-version
+.PHONY: x-pre-deps x-post-deps-extra-apt x-get-protocol-version
