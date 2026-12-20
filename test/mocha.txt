@@ -1,4 +1,4 @@
-(node:4613) [THREE_CJS_DEPRECATED] DeprecationWarning: `require("three")` is deprecated and will be removed.
+(node:3836) [THREE_CJS_DEPRECATED] DeprecationWarning: `require("three")` is deprecated and will be removed.
 Replace `const THREE = require("three")` with `import * as THREE from "three"`.
 (Use `node --trace-deprecation ...` to show where the warning was created)
 
@@ -563,7 +563,7 @@ Replace `const THREE = require("three")` with `import * as THREE from "three"`.
   [32m  [32m✔[39m[0m[90m should contain commands with actions[0m
 
 [0m  cli - start[0m
-  [32m  [32m✔[39m[0m[90m should contain start command and delegate to minecraftnpc start when exec is called[0m[31m (104ms)[0m
+  [32m  [32m✔[39m[0m[90m should contain start command and delegate to minecraftnpc start when exec is called[0m[31m (142ms)[0m
 AggregateError [ECONNREFUSED]: 
     at internalConnectMultiple (node:net:1135:18)
     at afterConnectMultiple (node:net:1716:7) {
@@ -1130,7 +1130,7 @@ AggregateError [ECONNREFUSED]:
   * [32mFinished jumping[39m
   [32m  [32m✔[39m[0m[90m should press and release jump control[0m
   * [32mFinished jumping[39m
-  [32m  [32m✔[39m[0m[90m should default the jump duration when not specified[0m[31m (501ms)[0m
+  [32m  [32m✔[39m[0m[90m should default the jump duration when not specified[0m[31m (502ms)[0m
   [32m  [32m✔[39m[0m[90m should return class name as id[0m
 
 [0m  ListChestSkill[0m
