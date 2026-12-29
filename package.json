@@ -42,7 +42,7 @@
     "mineflayer-pvp": "^1.3.2",
     "mineflayer-web-inventory": "^2.2.1",
     "prismarine-viewer": "^1.33.0",
-    "three": "^0.187.0"
+    "three": "^0.188.0"
   },
   "overrides": {
     "minecraft-data": "^3.113.2"
