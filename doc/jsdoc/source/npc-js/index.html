@@ -1,0 +1,1120 @@
+<!doctype html><html lang="en" data-scrollbar="styled"><head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><meta name="generator" content="clean-jsdoc-theme 5.5.1" /><title>npc.js</title><script>(function(){try{var d=document.documentElement;var t=localStorage.getItem('theme');if(t==='dark'){d.dataset.theme='dark'}else{d.dataset.theme='light'}var fs=localStorage.getItem('clean-font-size');if(fs==='sm'){d.style.fontSize='15px'}else if(fs==='lg'){d.style.fontSize='18px'}var ls=localStorage.getItem('clean-line-spacing');if(ls==='compact'){d.style.setProperty('--clean-line-height','1.4')}else if(ls==='relaxed'){d.style.setProperty('--clean-line-height','1.8')}}catch(_){}}());</script><link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin /><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@400;500;600;700&amp;family=Roboto:wght@400;500;600;700&amp;display=swap" /><link rel="stylesheet" href="/minecraft-npc/doc/jsdoc/_assets/styles.my8dmuep-e7ea8e0e.css" /></head><body><div class="flex min-h-screen flex-col bg-background text-(--clean-fg)"><header class="sticky top-0 z-30 border-b border-(--clean-border) bg-background"><div class="mx-auto flex h-16 w-full min-w-0 max-w-screen-2xl items-center gap-4 px-4"><a href="/minecraft-npc/doc/jsdoc" class="flex min-w-0 items-center pl-3 no-underline"><span class="truncate text-lg font-heading font-bold text-(--clean-fg)">Documentation</span></a><div class="ml-auto flex shrink-0 items-center gap-1"><div class="flex items-center gap-1"><div data-island="cmdk" data-island-id="i1"><button class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 text-muted-foreground hover:bg-accent hover:text-accent-foreground h-9 w-9" type="button" aria-haspopup="dialog" aria-expanded="false" aria-label="Search" title="Search (Ctrl K)"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-search" aria-hidden="true"><path d="m21 21-4.34-4.34"></path><circle cx="11" cy="11" r="8"></circle></svg></button></div></div><div class="hidden items-center gap-1 md:flex"><div data-island="theme-toggle" data-island-id="i2"><button class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 text-muted-foreground hover:bg-accent hover:text-accent-foreground h-9 w-9" type="button" aria-label="Switch to dark theme" title="Toggle theme"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sun" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2"></path><path d="M12 20v2"></path><path d="m4.93 4.93 1.41 1.41"></path><path d="m17.66 17.66 1.41 1.41"></path><path d="M2 12h2"></path><path d="M20 12h2"></path><path d="m6.34 17.66-1.41 1.41"></path><path d="m19.07 4.93-1.41 1.41"></path></svg></button></div><div data-island="settings" data-island-id="i3"><button class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 text-muted-foreground hover:bg-accent hover:text-accent-foreground h-9 w-9" type="button" aria-haspopup="dialog" aria-expanded="false" aria-label="Settings" title="Settings"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-settings" aria-hidden="true"><path d="M9.671 4.136a2.34 2.34 0 0 1 4.659 0 2.34 2.34 0 0 0 3.319 1.915 2.34 2.34 0 0 1 2.33 4.033 2.34 2.34 0 0 0 0 3.831 2.34 2.34 0 0 1-2.33 4.033 2.34 2.34 0 0 0-3.319 1.915 2.34 2.34 0 0 1-4.659 0 2.34 2.34 0 0 0-3.32-1.915 2.34 2.34 0 0 1-2.33-4.033 2.34 2.34 0 0 0 0-3.831A2.34 2.34 0 0 1 6.35 6.051a2.34 2.34 0 0 0 3.319-1.915"></path><circle cx="12" cy="12" r="3"></circle></svg></button></div></div><div class="md:hidden"><div data-island="mobile-nav" data-island-id="i4"><button class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 text-muted-foreground hover:bg-accent hover:text-accent-foreground h-9 w-9" type="button" aria-haspopup="dialog" aria-expanded="false" aria-label="Open navigation" title="Menu"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-panel-right" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2"></rect><path d="M15 3v18"></path></svg></button></div></div></div></div></header><div class="mx-auto grid w-full max-w-screen-2xl flex-1 grid-cols-1 gap-6 px-4 py-6 md:grid-cols-[16rem_minmax(0,1fr)]"><aside class="hidden md:block"><div class="sticky overflow-y-auto [scrollbar-gutter:stable] pr-2 top-20 max-h-[calc(100vh-6rem)]"><div data-island="sidebar" data-island-id="i5"><nav aria-label="Documentation navigation" class="text-(--clean-fg)"><div class="mt-4 first:mt-0"><ul class="m-0 list-none p-0"><li class="my-0.5"><a href="/minecraft-npc/doc/jsdoc/" class="group flex items-start gap-x-3 w-full px-3 py-1.5 text-left text-sm no-underline break-words hyphens-auto overflow-hidden rounded-xl outline-offset-[-1px] cursor-pointer text-[var(--clean-fg)] hover:bg-[var(--clean-bg-muted)]"><span class="min-w-0 wrap-break-words">Home</span></a></li></ul></div><div class="mt-4 first:mt-0"><button type="button" aria-expanded="true" class="mb-1 flex w-full items-center rounded-xl py-1.5 px-3 text-left text-sm font-bold text-(--clean-fg) cursor-pointer hover:bg-[var(--clean-bg-muted)]"><span class="min-w-0 wrap-break-words">Classes</span><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right ml-auto shrink-0 transition-transform rotate-90" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></button><ul class="m-0 list-none p-0"><li class="my-0.5"><a href="/minecraft-npc/doc/jsdoc/automode" class="group flex items-start gap-x-3 w-full px-3 py-1.5 text-left text-sm no-underline break-words hyphens-auto overflow-hidden rounded-xl outline-offset-[-1px] cursor-pointer text-[var(--clean-fg)] hover:bg-[var(--clean-bg-muted)]"><span class="min-w-0 wrap-break-words">AutoMode</span></a></li><li class="my-0.5"><a href="/minecraft-npc/doc/jsdoc/baseengine" class="group flex items-start gap-x-3 w-full px-3 py-1.5 text-left text-sm no-underline break-words hyphens-auto overflow-hidden rounded-xl outline-offset-[-1px] cursor-pointer text-[var(--clean-fg)] hover:bg-[var(--clean-bg-muted)]"><span class="min-w-0 wrap-break-words">BaseEngine</span></a></li><li class="my-0.5"><a href="/minecraft-npc/doc/jsdoc/homesteader" class="group flex items-start gap-x-3 w-full px-3 py-1.5 text-left text-sm no-underline break-words hyphens-auto overflow-hidden rounded-xl outline-offset-[-1px] cursor-pointer text-[var(--clean-fg)] hover:bg-[var(--clean-bg-muted)]"><span class="min-w-0 wrap-break-words">Homesteader</span></a></li><li class="my-0.5"><a href="/minecraft-npc/doc/jsdoc/minecraftnpc" class="group flex items-start gap-x-3 w-full px-3 py-1.5 text-left text-sm no-underline break-words hyphens-auto overflow-hidden rounded-xl outline-offset-[-1px] cursor-pointer text-[var(--clean-fg)] hover:bg-[var(--clean-bg-muted)]"><span class="min-w-0 wrap-break-words">MinecraftNpc</span></a></li></ul></div><div class="mt-4 first:mt-0"><button type="button" aria-expanded="true" class="mb-1 flex w-full items-center rounded-xl py-1.5 px-3 text-left text-sm font-bold text-(--clean-fg) cursor-pointer hover:bg-[var(--clean-bg-muted)]"><span class="min-w-0 wrap-break-words">Globals</span><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right ml-auto shrink-0 transition-transform rotate-90" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></button><ul class="m-0 list-none p-0"><li class="my-0.5"><a href="/minecraft-npc/doc/jsdoc/global" class="group flex items-start gap-x-3 w-full px-3 py-1.5 text-left text-sm no-underline break-words hyphens-auto overflow-hidden rounded-xl outline-offset-[-1px] cursor-pointer text-[var(--clean-fg)] hover:bg-[var(--clean-bg-muted)]"><span class="min-w-0 wrap-break-words">Globals</span></a></li></ul></div><div class="mt-4 first:mt-0"><ul class="m-0 list-none p-0"><li class="my-0.5"><a href="/minecraft-npc/doc/jsdoc/source" class="group flex items-start gap-x-3 w-full px-3 py-1.5 text-left text-sm no-underline break-words hyphens-auto overflow-hidden rounded-xl outline-offset-[-1px] cursor-pointer text-[var(--clean-fg)] hover:bg-[var(--clean-bg-muted)]"><span class="min-w-0 wrap-break-words">Source Files</span></a></li></ul></div></nav></div></div></aside><main class="min-w-0 px-4 md:px-8 lg:px-12"><div data-island="code-viewer" data-island-id="i0"><div class="my-4 overflow-hidden rounded-lg border border-(--clean-border) bg-(--clean-bg)"><div class="flex items-center justify-between border-b border-(--clean-border) bg-(--clean-bg-muted) px-3 py-2 text-sm"><span class="font-mono text-(--clean-fg)">npc.js</span><span class="text-xs text-(--clean-fg-muted)">javascript</span></div><div class="h-[calc(100vh-13rem)] min-h-[24rem]"><pre class="m-0 h-full overflow-auto whitespace-pre p-4 text-sm leading-relaxed text-(--clean-fg)"><code class="language-javascript">&quot;use strict&quot;;
+import bag from &quot;bagofcli&quot;;
+import v from &quot;./validator.js&quot;;
+import EatSkill from &quot;./skills/eat.js&quot;;
+import EmptyInventorySkill from &quot;./skills/empty-inventory.js&quot;;
+import GuardLocationSkill from &quot;./skills/guard-location.js&quot;;
+import MessageChatGptSkill from &quot;./skills/message-chatgpt.js&quot;;
+import MoveToLocationSkill from &quot;./skills/move-to-location.js&quot;;
+import MoveBlocksDistanceToDirectionSkill from &quot;./skills/move-blocks-distance-to-direction.js&quot;;
+import MoveToObjectSkill from &quot;./skills/move-to-object.js&quot;;
+import SayMessageSkill from &quot;./skills/say-message.js&quot;;
+import SleepSkill from &quot;./skills/sleep.js&quot;;
+import StopSkill from &quot;./skills/stop.js&quot;;
+import FollowPlayerSkill from &quot;./skills/follow-player.js&quot;;
+import JumpSkill from &quot;./skills/jump.js&quot;;
+import LookAtLocationSkill from &quot;./skills/look-at-location.js&quot;;
+import FaceDirectionSkill from &quot;./skills/face-direction.js&quot;;
+import WanderSkill from &quot;./skills/wander.js&quot;;
+import AttackPlayerSkill from &quot;./skills/attack-player.js&quot;;
+import AttackNearestEntitySkill from &quot;./skills/attack-nearest-entity.js&quot;;
+import HuntFoodSkill from &quot;./skills/hunt-food.js&quot;;
+import DefendPlayerSkill from &quot;./skills/defend-player.js&quot;;
+import FleeSkill from &quot;./skills/flee.js&quot;;
+import EquipItemSkill from &quot;./skills/equip-item.js&quot;;
+import EquipArmorSkill from &quot;./skills/equip-armor.js&quot;;
+import UnequipItemSkill from &quot;./skills/unequip-item.js&quot;;
+import DropItemSkill from &quot;./skills/drop-item.js&quot;;
+import TossHeldItemSkill from &quot;./skills/toss-held-item.js&quot;;
+import GiveItemSkill from &quot;./skills/give-item.js&quot;;
+import EatFoodSkill from &quot;./skills/eat-food.js&quot;;
+import CollectItemsSkill from &quot;./skills/collect-items.js&quot;;
+import DigBlockSkill from &quot;./skills/dig-block.js&quot;;
+import PlaceBlockSkill from &quot;./skills/place-block.js&quot;;
+import CollectBlockSkill from &quot;./skills/collect-block.js&quot;;
+import HarvestCropsSkill from &quot;./skills/harvest-crops.js&quot;;
+import PlantSeedsSkill from &quot;./skills/plant-seeds.js&quot;;
+import TillSoilSkill from &quot;./skills/till-soil.js&quot;;
+import ActivateBlockSkill from &quot;./skills/activate-block.js&quot;;
+import BuildPillarSkill from &quot;./skills/build-pillar.js&quot;;
+import CraftItemSkill from &quot;./skills/craft-item.js&quot;;
+import SmeltItemSkill from &quot;./skills/smelt-item.js&quot;;
+import ListChestSkill from &quot;./skills/list-chest.js&quot;;
+import DepositToChestSkill from &quot;./skills/deposit-to-chest.js&quot;;
+import WithdrawFromChestSkill from &quot;./skills/withdraw-from-chest.js&quot;;
+import MountEntitySkill from &quot;./skills/mount-entity.js&quot;;
+import DismountSkill from &quot;./skills/dismount.js&quot;;
+import FishSkill from &quot;./skills/fish.js&quot;;
+import UseItemOnEntitySkill from &quot;./skills/use-item-on-entity.js&quot;;
+import FeedAnimalSkill from &quot;./skills/feed-animal.js&quot;;
+import BreedAnimalsSkill from &quot;./skills/breed-animals.js&quot;;
+import ActivateItemSkill from &quot;./skills/activate-item.js&quot;;
+import SneakSkill from &quot;./skills/sneak.js&quot;;
+import SprintSkill from &quot;./skills/sprint.js&quot;;
+import SwingArmSkill from &quot;./skills/swing-arm.js&quot;;
+import DanceSkill from &quot;./skills/dance.js&quot;;
+import GestureSkill from &quot;./skills/gesture.js&quot;;
+import WhisperSkill from &quot;./skills/whisper.js&quot;;
+import CountEntitiesSkill from &quot;./skills/count-entities.js&quot;;
+import CountInventoryItemSkill from &quot;./skills/count-inventory-item.js&quot;;
+import FindNearbyThreatsSkill from &quot;./skills/find-nearby-threats.js&quot;;
+import FindNearestEntitySkill from &quot;./skills/find-nearest-entity.js&quot;;
+import FindNearestPlayerSkill from &quot;./skills/find-nearest-player.js&quot;;
+import GetEquippedArmorSkill from &quot;./skills/get-equipped-armor.js&quot;;
+import GetInventorySummarySkill from &quot;./skills/get-inventory-summary.js&quot;;
+import GetPlayerDistanceSkill from &quot;./skills/get-player-distance.js&quot;;
+import GetPlayerPositionSkill from &quot;./skills/get-player-position.js&quot;;
+import ListVisiblePlayersSkill from &quot;./skills/list-visible-players.js&quot;;
+import FindNearestAllowedAnimalSkill from &quot;./skills/find-nearest-allowed-animal.js&quot;;
+import GetSurvivalStateSkill from &quot;./skills/get-survival-state.js&quot;;
+import AutoMode from &quot;./auto-mode.js&quot;;
+
+class Npc {
+  constructor(bot, register, opts) {
+    this.bot = bot;
+    // Actions own player-facing messages for all skills managed by this NPC.
+    this.bot.deferSkillMessages = true;
+    this.register = register;
+    this.opts = opts;
+    this.autoMode = new AutoMode(this, opts);
+  }
+
+  getBot() {
+    return this.bot;
+  }
+
+  getRegister() {
+    return this.register;
+  }
+
+  getOpts() {
+    return this.opts;
+  }
+
+  getPosition() {
+    return this.bot.entity.position;
+  }
+
+  getPlayerPosition(player) {
+    return new GetPlayerPositionSkill(this.bot).do({ player: player });
+  }
+
+  /** Count inventory items without exposing Mineflayer inventory structures. */
+  countInventoryItem(itemName) {
+    return new CountInventoryItemSkill(this.bot).do({ itemName: itemName });
+  }
+
+  /** Return display-ready inventory entries. */
+  getInventorySummary() {
+    return new GetInventorySummarySkill(this.bot).do({});
+  }
+
+  /** Return equipped armor item names. */
+  getEquippedArmor() {
+    return new GetEquippedArmorSkill(this.bot).do({});
+  }
+
+  /** Return visible player names other than the NPC. */
+  listVisiblePlayers() {
+    return new ListVisiblePlayersSkill(this.bot).do({});
+  }
+
+  /** Return the nearest other player entity. */
+  findNearestPlayer() {
+    return new FindNearestPlayerSkill(this.bot).do({});
+  }
+
+  /** Return the nearest entity matching a name. */
+  findNearestEntity(entityName) {
+    return new FindNearestEntitySkill(this.bot).do({ entityName: entityName });
+  }
+
+  /** Count loaded entities matching a name or category. */
+  countEntities(entityName, maxDistance = 32) {
+    return new CountEntitiesSkill(this.bot).do({
+      entityName: entityName,
+      maxDistance: maxDistance,
+    });
+  }
+
+  /** Return hostile mob names within a maximum distance. */
+  findNearbyThreats(maxDistance) {
+    return new FindNearbyThreatsSkill(this.bot).do({
+      maxDistance: maxDistance,
+    });
+  }
+
+  /** Return the distance to a visible player. */
+  getPlayerDistance(player) {
+    return new GetPlayerDistanceSkill(this.bot).do({ player: player });
+  }
+
+  /** Enable auto-mode using a named autonomous policy engine. */
+  enableAutoMode(engineName) {
+    return this.autoMode.enable(engineName);
+  }
+
+  /** Disable autonomous decisions and cancel their current activity. */
+  disableAutoMode() {
+    return this.autoMode.disable();
+  }
+
+  /** Return the current auto-mode lifecycle state. */
+  getAutoModeStatus() {
+    return this.autoMode.getStatus();
+  }
+
+  /** Return the observations consumed by auto-mode survival policy. */
+  getSurvivalState(threatRadius) {
+    return new GetSurvivalStateSkill(this.bot).do({
+      threatRadius: threatRadius,
+    });
+  }
+
+  /** Find the nearest adult animal permitted by autonomous hunting policy. */
+  findNearestAllowedAnimal(allowedAnimals, maximumDistance) {
+    return new FindNearestAllowedAnimalSkill(this.bot).do({
+      allowedAnimals: allowedAnimals,
+      maximumDistance: maximumDistance,
+    });
+  }
+
+  eat() {
+    const skill = new EatSkill(this.bot);
+    const opts = {};
+    const validation = () => true;
+    const successMessage = `${this.bot.username} is eating`;
+    const failureMessage = `Unable to eat`;
+
+    return this._doSkill(
+      skill,
+      opts,
+      validation,
+      successMessage,
+      failureMessage,
+    );
+  }
+
+  emptyInventory() {
+    const skill = new EmptyInventorySkill(this.bot);
+    const opts = {};
+    const validation = () => true; // Always valid to empty inventory
+    const successMessage = `${this.bot.username} is emptying inventory`;
+    const failureMessage = `Unable to empty inventory`;
+
+    return this._doSkill(
+      skill,
+      opts,
+      validation,
+      successMessage,
+      failureMessage,
+    );
+  }
+
+  async guardLocation(posX, posY, posZ) {
+    await this.moveToLocation(posX, posY, posZ);
+
+    const skill = new GuardLocationSkill(this.bot);
+    const opts = { posX: posX, posY: posY, posZ: posZ };
+    const validation = () => v.isValidCoord(posX, posY, posZ);
+    const successMessage = `${this.bot.username} is guarding location: ${posX} ${posY} ${posZ}`;
+    const failureMessage = `Unable to guard invalid location: ${posX} ${posY} ${posZ}`;
+
+    return this._doSkill(
+      skill,
+      opts,
+      validation,
+      successMessage,
+      failureMessage,
+    );
+  }
+
+  messageChatGpt(player, message) {
+    const skill = new MessageChatGptSkill(this.bot);
+    const opts = { player: player, message: message };
+    const validation = () => v.isValidMessage(player, message);
+    const successMessage = `${this.bot.username} is sending ChatGPT message: ${message}`;
+    const failureMessage = `Unable to send invalid message: ${message}`;
+
+    return this._doSkill(
+      skill,
+      opts,
+      validation,
+      successMessage,
+      failureMessage,
+    );
+  }
+
+  moveToLocation(posX, posY, posZ) {
+    const skill = new MoveToLocationSkill(this.bot);
+    const opts = { posX: posX, posY: posY, posZ: posZ };
+    const validation = () => v.isValidCoord(posX, posY, posZ);
+    const successMessage = `${this.bot.username} is moving to location: ${posX} ${posY} ${posZ}`;
+    const failureMessage = `Unable to move ${this.bot.username} to invalid location: ${posX} ${posY} ${posZ}`;
+
+    return this._doSkill(
+      skill,
+      opts,
+      validation,
+      successMessage,
+      failureMessage,
+    );
+  }
+
+  moveToObject(objectName) {
+    const skill = new MoveToObjectSkill(this.bot);
+    const opts = { objectName: objectName };
+    const validation = () => v.isValidMessage(objectName);
+    const successMessage = `${this.bot.username} found object: ${objectName}`;
+    const failureMessage = `Unable to find object: ${objectName}`;
+
+    return this._doQuerySkill(
+      skill,
+      opts,
+      validation,
+      successMessage,
+      failureMessage,
+    );
+  }
+
+  moveBlocksDistanceToDirection(distance, direction) {
+    const skill = new MoveBlocksDistanceToDirectionSkill(this.bot);
+    const opts = { distance: distance, direction: direction };
+    const validation = () => v.isValidMoveDirection(distance, direction);
+    const successMessage = `${this.bot.username} is moving ${distance} blocks ${direction}`;
+    const failureMessage = `Unable to move ${this.bot.username} ${distance} blocks ${direction}`;
+
+    return this._doSkill(
+      skill,
+      opts,
+      validation,
+      successMessage,
+      failureMessage,
+    );
+  }
+
+  sayMessage(message) {
+    const skill = new SayMessageSkill(this.bot);
+    const opts = { message: message };
+    const validation = () => v.isValidMessage(message);
+    const successMessage = `${this.bot.username} is saying message: ${message}`;
+    const failureMessage = `Unable to say invalid message: ${message}`;
+
+    return this._doSkill(
+      skill,
+      opts,
+      validation,
+      successMessage,
+      failureMessage,
+    );
+  }
+
+  sleep() {
+    const skill = new SleepSkill(this.bot);
+    const opts = {};
+    const validation = () => true;
+    const successMessage = `${this.bot.username} is going to sleep`;
+    const failureMessage = `Unable to sleep`;
+
+    return this._doSkill(
+      skill,
+      opts,
+      validation,
+      successMessage,
+      failureMessage,
+    );
+  }
+
+  stop() {
+    const skill = new StopSkill(this.bot);
+    const opts = {};
+    const validation = () => true; // Always valid to stop current bot activity
+    const successMessage = `${this.bot.username} is stopping current activity`;
+    const failureMessage = `Unable to stop current activity`;
+
+    return this._doSkill(
+      skill,
+      opts,
+      validation,
+      successMessage,
+      failureMessage,
+    );
+  }
+
+  followPlayer(player) {
+    const skill = new FollowPlayerSkill(this.bot);
+    const opts = { player: player };
+    const validation = () => v.isValidMessage(player);
+    const successMessage = `${this.bot.username} is following ${player}`;
+    const failureMessage = `Unable to follow invalid player: ${player}`;
+
+    return this._doSkill(
+      skill,
+      opts,
+      validation,
+      successMessage,
+      failureMessage,
+    );
+  }
+
+  jump() {
+    const skill = new JumpSkill(this.bot);
+    const opts = {};
+    const validation = () => true;
+    const successMessage = `${this.bot.username} is jumping`;
+    const failureMessage = `Unable to jump`;
+
+    return this._doSkill(
+      skill,
+      opts,
+      validation,
+      successMessage,
+      failureMessage,
+    );
+  }
+
+  lookAtLocation(posX, posY, posZ) {
+    const skill = new LookAtLocationSkill(this.bot);
+    const opts = { posX: posX, posY: posY, posZ: posZ };
+    const validation = () => v.isValidCoord(posX, posY, posZ);
+    const successMessage = `${this.bot.username} is looking at location: ${posX} ${posY} ${posZ}`;
+    const failureMessage = `Unable to look at invalid location: ${posX} ${posY} ${posZ}`;
+
+    return this._doSkill(
+      skill,
+      opts,
+      validation,
+      successMessage,
+      failureMessage,
+    );
+  }
+
+  faceDirection(direction) {
+    const skill = new FaceDirectionSkill(this.bot);
+    const opts = { direction: direction };
+    const validation = () => v.isValidFaceDirection(direction);
+    const successMessage = `${this.bot.username} is facing ${direction}`;
+    const failureMessage = `Unable to face invalid direction: ${direction}`;
+
+    return this._doSkill(
+      skill,
+      opts,
+      validation,
+      successMessage,
+      failureMessage,
+    );
+  }
+
+  wander() {
+    const skill = new WanderSkill(this.bot);
+    const opts = {};
+    const validation = () => true;
+    const successMessage = `${this.bot.username} selected a wander destination`;
+    const failureMessage = `Unable to select a wander destination`;
+
+    return this._doQuerySkill(
+      skill,
+      opts,
+      validation,
+      successMessage,
+      failureMessage,
+    );
+  }
+
+  attackPlayer(player) {
+    const skill = new AttackPlayerSkill(this.bot);
+    const opts = { player: player };
+    const validation = () => v.isValidMessage(player);
+    const successMessage = `${this.bot.username} is attacking player: ${player}`;
+    const failureMessage = `Unable to attack invalid player: ${player}`;
+
+    return this._doSkill(
+      skill,
+      opts,
+      validation,
+      successMessage,
+      failureMessage,
+    );
+  }
+
+  attackNearestEntity(entityName) {
+    const skill = new AttackNearestEntitySkill(this.bot);
+    const opts = { entityName: entityName };
+    const validation = () => v.isValidMessage(entityName);
+    const successMessage = `${this.bot.username} is attacking nearest: ${entityName}`;
+    const failureMessage = `Unable to attack invalid entity: ${entityName}`;
+
+    return this._doSkill(
+      skill,
+      opts,
+      validation,
+      successMessage,
+      failureMessage,
+    );
+  }
+
+  huntFood(allowedAnimals, maximumDistance) {
+    const skill = new HuntFoodSkill(this.bot);
+    const opts = {
+      allowedAnimals: allowedAnimals,
+      maximumDistance: maximumDistance,
+    };
+    const validation = () =>
+      v.isValidStringArray(allowedAnimals) &amp;&amp;
+      v.isValidPositiveInteger(maximumDistance);
+    const successMessage = `${this.bot.username} is hunting for food`;
+    const failureMessage = `Unable to hunt for food`;
+
+    return this._doSkill(
+      skill,
+      opts,
+      validation,
+      successMessage,
+      failureMessage,
+    );
+  }
+
+  defendPlayer(player) {
+    const skill = new DefendPlayerSkill(this.bot);
+    const opts = { player: player };
+    const validation = () => v.isValidMessage(player);
+    const successMessage = `${this.bot.username} is defending player: ${player}`;
+    const failureMessage = `Unable to defend invalid player: ${player}`;
+
+    return this._doSkill(
+      skill,
+      opts,
+      validation,
+      successMessage,
+      failureMessage,
+    );
+  }
+
+  flee() {
+    const skill = new FleeSkill(this.bot);
+    const opts = {};
+    const validation = () => true;
+    const successMessage = `${this.bot.username} selected a flee destination`;
+    const failureMessage = `Unable to select a flee destination`;
+
+    return this._doQuerySkill(
+      skill,
+      opts,
+      validation,
+      successMessage,
+      failureMessage,
+    );
+  }
+
+  equipItem(itemName, destination) {
+    const skill = new EquipItemSkill(this.bot);
+    const opts = { itemName: itemName, destination: destination };
+    const validation = () =>
+      v.isValidMessage(itemName) &amp;&amp; v.isValidEquipDestination(destination);
+    const successMessage = `${this.bot.username} is equipping ${itemName} to ${destination}`;
+    const failureMessage = `Unable to equip invalid item: ${itemName} to ${destination}`;
+
+    return this._doSkill(
+      skill,
+      opts,
+      validation,
+      successMessage,
+      failureMessage,
+    );
+  }
+
+  equipArmor() {
+    const skill = new EquipArmorSkill(this.bot);
+    const opts = {};
+    const validation = () => true;
+    const successMessage = `${this.bot.username} is equipping armor`;
+    const failureMessage = `Unable to equip armor`;
+
+    return this._doSkill(
+      skill,
+      opts,
+      validation,
+      successMessage,
+      failureMessage,
+    );
+  }
+
+  unequipItem() {
+    const skill = new UnequipItemSkill(this.bot);
+    const opts = {};
+    const validation = () => true;
+    const successMessage = `${this.bot.username} is unequipping held item`;
+    const failureMessage = `Unable to unequip held item`;
+
+    return this._doSkill(
+      skill,
+      opts,
+      validation,
+      successMessage,
+      failureMessage,
+    );
+  }
+
+  dropItem(itemName) {
+    const skill = new DropItemSkill(this.bot);
+    const opts = { itemName: itemName };
+    const validation = () => v.isValidMessage(itemName);
+    const successMessage = `${this.bot.username} is dropping item: ${itemName}`;
+    const failureMessage = `Unable to drop invalid item: ${itemName}`;
+
+    return this._doSkill(
+      skill,
+      opts,
+      validation,
+      successMessage,
+      failureMessage,
+    );
+  }
+
+  tossHeldItem() {
+    const skill = new TossHeldItemSkill(this.bot);
+    const opts = {};
+    const validation = () => true;
+    const successMessage = `${this.bot.username} is tossing held item`;
+    const failureMessage = `Unable to toss held item`;
+
+    return this._doSkill(
+      skill,
+      opts,
+      validation,
+      successMessage,
+      failureMessage,
+    );
+  }
+
+  giveItem(player, itemName) {
+    const skill = new GiveItemSkill(this.bot);
+    const opts = { player: player, itemName: itemName };
+    const validation = () =>
+      v.isValidMessage(player) &amp;&amp; v.isValidMessage(itemName);
+    const successMessage = `${this.bot.username} is giving ${itemName} to ${player}`;
+    const failureMessage = `Unable to give invalid item: ${itemName} to ${player}`;
+
+    return this._doSkill(
+      skill,
+      opts,
+      validation,
+      successMessage,
+      failureMessage,
+    );
+  }
+
+  eatFood(itemName) {
+    const skill = new EatFoodSkill(this.bot);
+    const opts = { itemName: itemName };
+    const validation = () => v.isValidMessage(itemName);
+    const successMessage = `${this.bot.username} is eating ${itemName}`;
+    const failureMessage = `Unable to eat invalid food: ${itemName}`;
+
+    return this._doSkill(
+      skill,
+      opts,
+      validation,
+      successMessage,
+      failureMessage,
+    );
+  }
+
+  collectItems() {
+    const skill = new CollectItemsSkill(this.bot);
+    const opts = {};
+    const validation = () => true;
+    const successMessage = `${this.bot.username} found a dropped item`;
+    const failureMessage = `Unable to find dropped items`;
+
+    return this._doQuerySkill(
+      skill,
+      opts,
+      validation,
+      successMessage,
+      failureMessage,
+    );
+  }
+
+  digBlock(target) {
+    const skill = new DigBlockSkill(this.bot);
+    const opts = { target: target };
+    const validation = () => v.isValidDigTarget(target);
+    const successMessage = `${this.bot.username} is digging block: ${target}`;
+    const failureMessage = `Unable to dig invalid target: ${target}`;
+
+    return this._doSkill(
+      skill,
+      opts,
+      validation,
+      successMessage,
+      failureMessage,
+    );
+  }
+
+  placeBlock(itemName) {
+    const skill = new PlaceBlockSkill(this.bot);
+    const opts = { itemName: itemName };
+    const validation = () => v.isValidMessage(itemName);
+    const successMessage = `${this.bot.username} is placing block: ${itemName}`;
+    const failureMessage = `Unable to place invalid block: ${itemName}`;
+
+    return this._doSkill(
+      skill,
+      opts,
+      validation,
+      successMessage,
+      failureMessage,
+    );
+  }
+
+  collectBlock(blockName) {
+    const skill = new CollectBlockSkill(this.bot);
+    const opts = { blockName: blockName };
+    const validation = () => v.isValidMessage(blockName);
+    const successMessage = `${this.bot.username} is collecting block: ${blockName}`;
+    const failureMessage = `Unable to collect invalid block: ${blockName}`;
+
+    return this._doSkill(
+      skill,
+      opts,
+      validation,
+      successMessage,
+      failureMessage,
+    );
+  }
+
+  harvestCrops() {
+    const skill = new HarvestCropsSkill(this.bot);
+    const opts = {};
+    const validation = () => true;
+    const successMessage = `${this.bot.username} is harvesting crops`;
+    const failureMessage = `Unable to harvest crops`;
+
+    return this._doSkill(
+      skill,
+      opts,
+      validation,
+      successMessage,
+      failureMessage,
+    );
+  }
+
+  plantSeeds() {
+    const skill = new PlantSeedsSkill(this.bot);
+    const opts = {};
+    const validation = () => true;
+    const successMessage = `${this.bot.username} is planting seeds`;
+    const failureMessage = `Unable to plant seeds`;
+
+    return this._doSkill(
+      skill,
+      opts,
+      validation,
+      successMessage,
+      failureMessage,
+    );
+  }
+
+  tillSoil() {
+    const skill = new TillSoilSkill(this.bot);
+    const opts = {};
+    const validation = () => true;
+    const successMessage = `${this.bot.username} is tilling soil`;
+    const failureMessage = `Unable to till soil`;
+
+    return this._doSkill(
+      skill,
+      opts,
+      validation,
+      successMessage,
+      failureMessage,
+    );
+  }
+
+  activateBlock(blockName) {
+    const skill = new ActivateBlockSkill(this.bot);
+    const opts = { blockName: blockName };
+    const validation = () => v.isValidMessage(blockName);
+    const successMessage = `${this.bot.username} is activating block: ${blockName}`;
+    const failureMessage = `Unable to activate invalid block: ${blockName}`;
+
+    return this._doSkill(
+      skill,
+      opts,
+      validation,
+      successMessage,
+      failureMessage,
+    );
+  }
+
+  buildPillar(height) {
+    const skill = new BuildPillarSkill(this.bot);
+    const opts = { height: height };
+    const validation = () => v.isValidPositiveInteger(height);
+    const successMessage = `${this.bot.username} is building a pillar of height: ${height}`;
+    const failureMessage = `Unable to build pillar with invalid height: ${height}`;
+
+    return this._doSkill(
+      skill,
+      opts,
+      validation,
+      successMessage,
+      failureMessage,
+    );
+  }
+
+  craftItem(itemName) {
+    const skill = new CraftItemSkill(this.bot);
+    const opts = { itemName: itemName };
+    const validation = () => v.isValidMessage(itemName);
+    const successMessage = `${this.bot.username} is crafting: ${itemName}`;
+    const failureMessage = `Unable to craft invalid item: ${itemName}`;
+
+    return this._doSkill(
+      skill,
+      opts,
+      validation,
+      successMessage,
+      failureMessage,
+    );
+  }
+
+  smeltItem(itemName) {
+    const skill = new SmeltItemSkill(this.bot);
+    const opts = { itemName: itemName };
+    const validation = () => v.isValidMessage(itemName);
+    const successMessage = `${this.bot.username} is smelting: ${itemName}`;
+    const failureMessage = `Unable to smelt invalid item: ${itemName}`;
+
+    return this._doSkill(
+      skill,
+      opts,
+      validation,
+      successMessage,
+      failureMessage,
+    );
+  }
+
+  listChest() {
+    const skill = new ListChestSkill(this.bot);
+    const opts = {};
+    const validation = () => true;
+    const successMessage = `${this.bot.username} is listing chest contents`;
+    const failureMessage = `Unable to list chest contents`;
+
+    return this._doSkill(
+      skill,
+      opts,
+      validation,
+      successMessage,
+      failureMessage,
+    );
+  }
+
+  depositToChest() {
+    const skill = new DepositToChestSkill(this.bot);
+    const opts = {};
+    const validation = () => true;
+    const successMessage = `${this.bot.username} is depositing items into chest`;
+    const failureMessage = `Unable to deposit items into chest`;
+
+    return this._doSkill(
+      skill,
+      opts,
+      validation,
+      successMessage,
+      failureMessage,
+    );
+  }
+
+  withdrawFromChest(itemName) {
+    const skill = new WithdrawFromChestSkill(this.bot);
+    const opts = { itemName: itemName };
+    const validation = () => v.isValidMessage(itemName);
+    const successMessage = `${this.bot.username} is withdrawing ${itemName} from chest`;
+    const failureMessage = `Unable to withdraw invalid item: ${itemName} from chest`;
+
+    return this._doSkill(
+      skill,
+      opts,
+      validation,
+      successMessage,
+      failureMessage,
+    );
+  }
+
+  withdrawAllFromChest() {
+    const skill = new WithdrawFromChestSkill(this.bot);
+    const opts = {};
+    const validation = () => true;
+    const successMessage = `${this.bot.username} is withdrawing all items from chest`;
+    const failureMessage = `Unable to withdraw all items from chest`;
+
+    return this._doSkill(
+      skill,
+      opts,
+      validation,
+      successMessage,
+      failureMessage,
+    );
+  }
+
+  mountEntity(entityName) {
+    const skill = new MountEntitySkill(this.bot);
+    const opts = { entityName: entityName };
+    const validation = () => v.isValidMessage(entityName);
+    const successMessage = `${this.bot.username} is mounting: ${entityName}`;
+    const failureMessage = `Unable to mount invalid entity: ${entityName}`;
+
+    return this._doSkill(
+      skill,
+      opts,
+      validation,
+      successMessage,
+      failureMessage,
+    );
+  }
+
+  dismount() {
+    const skill = new DismountSkill(this.bot);
+    const opts = {};
+    const validation = () => true;
+    const successMessage = `${this.bot.username} is dismounting`;
+    const failureMessage = `Unable to dismount`;
+
+    return this._doSkill(
+      skill,
+      opts,
+      validation,
+      successMessage,
+      failureMessage,
+    );
+  }
+
+  fish() {
+    const skill = new FishSkill(this.bot);
+    const opts = {};
+    const validation = () => true;
+    const successMessage = `${this.bot.username} is fishing`;
+    const failureMessage = `Unable to fish`;
+
+    return this._doSkill(
+      skill,
+      opts,
+      validation,
+      successMessage,
+      failureMessage,
+    );
+  }
+
+  useItemOnEntity(itemName, entityName) {
+    const skill = new UseItemOnEntitySkill(this.bot);
+    const opts = { itemName: itemName, entityName: entityName };
+    const validation = () =>
+      v.isValidMessage(itemName) &amp;&amp; v.isValidMessage(entityName);
+    const successMessage = `${this.bot.username} is using ${itemName} on ${entityName}`;
+    const failureMessage = `Unable to use invalid item: ${itemName} on ${entityName}`;
+
+    return this._doSkill(
+      skill,
+      opts,
+      validation,
+      successMessage,
+      failureMessage,
+    );
+  }
+
+  feedAnimal(entityName) {
+    const skill = new FeedAnimalSkill(this.bot);
+    const opts = { entityName: entityName };
+    const validation = () => v.isValidMessage(entityName);
+    const successMessage = `${this.bot.username} is feeding: ${entityName}`;
+    const failureMessage = `Unable to feed invalid animal: ${entityName}`;
+
+    return this._doSkill(
+      skill,
+      opts,
+      validation,
+      successMessage,
+      failureMessage,
+    );
+  }
+
+  breedAnimals(entityName) {
+    const skill = new BreedAnimalsSkill(this.bot);
+    const opts = { entityName: entityName };
+    const validation = () => v.isValidMessage(entityName);
+    const successMessage = `${this.bot.username} is breeding: ${entityName}`;
+    const failureMessage = `Unable to breed invalid animals: ${entityName}`;
+
+    return this._doSkill(
+      skill,
+      opts,
+      validation,
+      successMessage,
+      failureMessage,
+    );
+  }
+
+  activateItem(itemName) {
+    const skill = new ActivateItemSkill(this.bot);
+    const opts = { itemName: itemName };
+    const validation = () => v.isValidMessage(itemName);
+    const successMessage = `${this.bot.username} is activating item: ${itemName}`;
+    const failureMessage = `Unable to activate invalid item: ${itemName}`;
+
+    return this._doSkill(
+      skill,
+      opts,
+      validation,
+      successMessage,
+      failureMessage,
+    );
+  }
+
+  sneak(enable) {
+    const skill = new SneakSkill(this.bot);
+    const opts = { enable: enable };
+    const validation = () => v.isValidBoolean(enable);
+    const successMessage = `${this.bot.username} is setting sneak to ${enable}`;
+    const failureMessage = `Unable to set sneak to invalid value: ${enable}`;
+
+    return this._doSkill(
+      skill,
+      opts,
+      validation,
+      successMessage,
+      failureMessage,
+    );
+  }
+
+  sprint() {
+    const skill = new SprintSkill(this.bot);
+    const opts = {};
+    const validation = () => true;
+    const successMessage = `${this.bot.username} is sprinting`;
+    const failureMessage = `Unable to sprint`;
+
+    return this._doSkill(
+      skill,
+      opts,
+      validation,
+      successMessage,
+      failureMessage,
+    );
+  }
+
+  swingArm() {
+    const skill = new SwingArmSkill(this.bot);
+    const opts = {};
+    const validation = () => true;
+    const successMessage = `${this.bot.username} is swinging arm`;
+    const failureMessage = `Unable to swing arm`;
+
+    return this._doSkill(
+      skill,
+      opts,
+      validation,
+      successMessage,
+      failureMessage,
+    );
+  }
+
+  dance() {
+    const skill = new DanceSkill(this.bot);
+    const opts = {};
+    const validation = () => true;
+    const successMessage = `${this.bot.username} is dancing`;
+    const failureMessage = `Unable to dance`;
+
+    return this._doSkill(
+      skill,
+      opts,
+      validation,
+      successMessage,
+      failureMessage,
+    );
+  }
+
+  gesture(gestureName) {
+    const skill = new GestureSkill(this.bot);
+    const opts = { gestureName: gestureName };
+    const validation = () => v.isValidGesture(gestureName);
+    const successMessage = `${this.bot.username} is gesturing: ${gestureName}`;
+    const failureMessage = `Unable to gesture invalid gesture: ${gestureName}`;
+
+    return this._doSkill(
+      skill,
+      opts,
+      validation,
+      successMessage,
+      failureMessage,
+    );
+  }
+
+  whisper(player, message) {
+    const skill = new WhisperSkill(this.bot);
+    const opts = { player: player, message: message };
+    const validation = () =>
+      v.isValidMessage(player) &amp;&amp; v.isValidMessage(message);
+    const successMessage = `${this.bot.username} is whispering to ${player}`;
+    const failureMessage = `Unable to whisper invalid message to ${player}`;
+
+    return this._doSkill(
+      skill,
+      opts,
+      validation,
+      successMessage,
+      failureMessage,
+    );
+  }
+
+  async _doSkill(skill, opts, validation, _successMessage, failureMessage) {
+    if (validation()) {
+      try {
+        const result = await skill.do(opts);
+        return result?.message
+          ? { ...result, status: result.status || &quot;success&quot; }
+          : &quot;success&quot;;
+      } catch (err) {
+        bag.logStepItemError(`${failureMessage}: ${err.message}`);
+        return {
+          status: &quot;failed&quot;,
+          message: err.message,
+        };
+      }
+    }
+
+    bag.logStepItemError(failureMessage);
+    return &quot;failed&quot;;
+  }
+
+  /**
+   * Execute a read-only domain skill and retain the value for action-level
+   * orchestration. Query failures are returned instead of speaking directly.
+   */
+  async _doQuerySkill(
+    skill,
+    opts,
+    validation,
+    _successMessage,
+    failureMessage,
+  ) {
+    if (!validation()) {
+      bag.logStepItemError(failureMessage);
+      return { status: &quot;failed&quot;, message: failureMessage };
+    }
+
+    try {
+      const value = await skill.do(opts);
+      return { status: &quot;success&quot;, value: value };
+    } catch (err) {
+      bag.logStepItemError(`${failureMessage}: ${err.message}`);
+      return { status: &quot;failed&quot;, message: err.message };
+    }
+  }
+}
+
+export { Npc as default };
+</code></pre></div></div></div></main></div><footer class="border-t border-(--clean-border) bg-background py-6 text-sm text-muted-foreground"><div class="mx-auto flex w-full max-w-screen-2xl flex-col items-start justify-between gap-2 px-4 md:flex-row md:items-center"><div class="flex items-center gap-1.5"><span>Documentation</span><span>© 2026</span></div></div></footer></div><script type="application/json" data-island-props>{"i0":{"language":"javascript","filename":"npc.js"},"i1":{"basePath":"/minecraft-npc/doc/jsdoc","searchIndexUrl":"/minecraft-npc/doc/jsdoc/_assets/search-index.my8dmuep-e7ea8e0e.json"},"i2":{},"i3":{},"i4":{"nav":[{"label":"Home","slug":"","order":-1},{"label":"AutoMode","slug":"automode","group":"Classes","order":0},{"label":"BaseEngine","slug":"baseengine","group":"Classes","order":0},{"label":"Homesteader","slug":"homesteader","group":"Classes","order":0},{"label":"MinecraftNpc","slug":"minecraftnpc","group":"Classes","order":0},{"label":"Globals","slug":"global","group":"Globals","order":8},{"label":"Source Files","slug":"source","order":11}],"currentSlug":"source/npc-js","basePath":"/minecraft-npc/doc/jsdoc","collapsibleGroups":["Classes","Globals"]},"i5":{"nav":[{"label":"Home","slug":"","order":-1},{"label":"AutoMode","slug":"automode","group":"Classes","order":0},{"label":"BaseEngine","slug":"baseengine","group":"Classes","order":0},{"label":"Homesteader","slug":"homesteader","group":"Classes","order":0},{"label":"MinecraftNpc","slug":"minecraftnpc","group":"Classes","order":0},{"label":"Globals","slug":"global","group":"Globals","order":8},{"label":"Source Files","slug":"source","order":11}],"currentSlug":"source/npc-js","basePath":"/minecraft-npc/doc/jsdoc","collapsibleGroups":["Classes","Globals"]}}</script><script type="module">(function(){var map={"theme-toggle":"/minecraft-npc/doc/jsdoc/_islands/theme-toggle-JW3T2MP5.js","settings":"/minecraft-npc/doc/jsdoc/_islands/settings-YVVUNS6Y.js","code-viewer":"/minecraft-npc/doc/jsdoc/_islands/code-viewer-KG6UC3W5.js","embed":"/minecraft-npc/doc/jsdoc/_islands/embed-BDGEH226.js","playground":"/minecraft-npc/doc/jsdoc/_islands/playground-65AQBZBI.js","tabs":"/minecraft-npc/doc/jsdoc/_islands/tabs-NRSQKCSU.js","sidebar":"/minecraft-npc/doc/jsdoc/_islands/sidebar-VVBDIZ2R.js","mobile-nav":"/minecraft-npc/doc/jsdoc/_islands/mobile-nav-3NPXJ3PX.js","toc":"/minecraft-npc/doc/jsdoc/_islands/toc-QKGGPBYP.js","toc-mobile":"/minecraft-npc/doc/jsdoc/_islands/toc-mobile-NGKLYLY4.js","cmdk":"/minecraft-npc/doc/jsdoc/_islands/cmdk-Q4M7P3KI.js","code-tabs":"/minecraft-npc/doc/jsdoc/_islands/code-tabs-4N5C2Y7M.js","copy-btn":"/minecraft-npc/doc/jsdoc/_islands/copy-btn-TFX2PFUD.js","copy-page":"/minecraft-npc/doc/jsdoc/_islands/copy-page-VYNNJJ5L.js"};var seen=new Set();document.querySelectorAll('[data-island]').forEach(function(el){seen.add(el.getAttribute('data-island'));});seen.forEach(function(name){var src=map[name];if(src){import(src);}});})();</script><script>(function(){function flash(h){var b=h.querySelector('[data-heading-anchor]');if(!b)return;b.setAttribute('data-copied','');window.setTimeout(function(){b.removeAttribute('data-copied');},3000);}function onClick(e){var t=e.target;if(!t||!t.closest)return;if(t.closest('a'))return;var h=t.closest('h1[id],h2[id],h3[id],h4[id],h5[id],h6[id]');if(!h)return;var id=h.id;if(!id)return;var iconOnly=!!t.closest('[data-heading-anchor]');if(!iconOnly){if(location.hash.slice(1)===id){h.scrollIntoView();}else{location.hash=id;}}try{var url=location.origin+location.pathname+location.search+'#'+id;if(navigator.clipboard){navigator.clipboard.writeText(url).then(function(){flash(h);}).catch(function(){});}}catch(_){}}document.addEventListener('click',onClick);}());</script><script>(function(){var IDLE=700;var timers=new WeakMap();function onScroll(e){var el=e.target;if(el===document||el===window)el=document.documentElement;if(!el||!el.classList)return;el.classList.add('clean-scrolling');var prev=timers.get(el);if(prev)window.clearTimeout(prev);timers.set(el,window.setTimeout(function(){el.classList.remove('clean-scrolling');},IDLE));}document.addEventListener('scroll',onScroll,true);}());</script></body></html>
