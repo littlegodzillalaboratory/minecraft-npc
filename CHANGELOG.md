@@ -7,7 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## Unreleased
 
 ### Changed
-- Improve repo setup via Suntory 1.15.0
+- Improve repo setup via Suntory 1.16.0
+- Upgrade Bob to 6.1.0
 
 ## 1.0.1 - 2026-09-25
 ### Fixed
