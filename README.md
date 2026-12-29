@@ -311,7 +311,7 @@ Bot has been kicked:
 <!-- BEGIN:BUILD_REPORTS -->
 Build reports:
 
-* [Code complexity report](https://littlegodzillalaboratory.github.io/minecraft-npc/complexity/plato/index.html)
+* [Code complexity report](https://littlegodzillalaboratory.github.io/minecraft-npc/complexity/eslint.txt)
 * [Unit tests report](https://littlegodzillalaboratory.github.io/minecraft-npc/test/mocha.txt)
 * [Test coverage report](https://littlegodzillalaboratory.github.io/minecraft-npc/coverage/c8/index.html)
 * [Integration tests report](https://littlegodzillalaboratory.github.io/minecraft-npc/test-integration/cmdt.txt)
