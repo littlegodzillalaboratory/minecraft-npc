@@ -148,7 +148,7 @@ npm notice 478B lib/actions/withdraw-item-from-chest.js
 npm notice 1.9kB lib/auto-mode.js
 npm notice 4.0kB lib/cli.js
 npm notice 2.5kB lib/engines/base.js
-npm notice 6.6kB lib/engines/homesteader.js
+npm notice 6.7kB lib/engines/homesteader.js
 npm notice 4.7kB lib/minecraft-npc.js
 npm notice 32.4kB lib/npc.js
 npm notice 740B lib/register.js
@@ -222,10 +222,10 @@ npm notice 1.3kB lib/skills/withdraw-from-chest.js
 npm notice 2.0kB lib/validator.js
 npm notice 1.7kB package.json
 npm notice 426B suntory.yml
-npm notice 1.4kB test-integration/bot.yml
+npm notice 722B test-integration/bot.yml
 npm notice 381B test-integration/commands.yaml
-npm notice 272B test-integration/fixtures/docker-compose.yaml
-npm notice 896B test-integration/fixtures/Makefile
+npm notice 270B test-integration/fixtures/docker-compose.yaml
+npm notice 1.2kB test-integration/fixtures/Makefile
 npm notice 872B test/actions/attack-nearest-mob.js
 npm notice 816B test/actions/attack-player.js
 npm notice 892B test/actions/back-away.js
@@ -414,10 +414,10 @@ npm notice Tarball Details
 npm notice name: minecraft-npc
 npm notice version: 1.0.2-pre.0
 npm notice filename: minecraft-npc-1.0.2-pre.0.tgz
-npm notice package size: 477.4 kB
-npm notice unpacked size: 954.9 kB
-npm notice shasum: 685d6587b6a5baaba499c41de0e0e2658dc40b77
-npm notice integrity: sha512-0PlMHPt7HbAw4[...]qpgZsEQNYwfFw==
+npm notice package size: 477.7 kB
+npm notice unpacked size: 954.7 kB
+npm notice shasum: fa0c44e16b792aabc0f770ac58f992ac61564579
+npm notice integrity: sha512-1xmcKU3RM4M0g[...]A0TuyQEZAPL9w==
 npm notice total files: 409
 npm notice
 minecraft-npc-1.0.2-pre.0.tgz
